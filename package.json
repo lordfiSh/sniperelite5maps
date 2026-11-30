@@ -38,7 +38,7 @@
     "ddslick": "^1.0.3",
     "font-awesome": "^4.6.3",
     "fuse.js": "^6.6.2",
-    "i18next": "^21.8.3",
+    "i18next": "^26.3.4",
     "i18next-http-backend": "^4.0.4",
     "jquery": "^3.0.0",
     "jquery-i18next": "^1.2.1",
