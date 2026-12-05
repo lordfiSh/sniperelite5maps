@@ -202,5 +202,16 @@
     "special": {
         "1.label": "Gnome",
         "2.label": "Poison"
+    },
+
+    "longshot-position": {
+      "1": {
+      "desc": "Stand on top of the ledge with vines that lead to the roof of the \"Countryside House\" starting point.<br><a href=\"../images/longshots/m05-festung-guernsey.jpg\" target=\"_blank\">View sightline</a>"
+    }
+    },
+    "longshot-target": {
+        "1": {
+        "desc": "The target is called \"Hugo Lindemann\" and moves between two embrasures on a bunker with a Stone Eagle on top. He can be hard to spot through the tree line. You must kill the target from at least 675 meters to earn the Authentic Long Shot gold medal."
+        }
     }
 }
