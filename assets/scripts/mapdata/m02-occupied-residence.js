@@ -136,3 +136,7 @@ app.mapData.markers = [
 	makeMarker('truck', 0, 1447, 1121),
 	makeMarker('vip-car', 0, 2172, 1728),
 ];
+
+app.mapData.longShots = [
+	makeLongShot(1, [1601,795], [2738,2197]),
+];
