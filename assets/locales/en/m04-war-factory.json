@@ -184,5 +184,16 @@
   "special": {
     "1.label": "Place Rat Bomb",
     "2.label": "Destructible Wall"
+  },
+
+  "longshot-position": {
+      "1": {
+      "desc": "Right outside the default starting point near the well-worn green door where you get the rat bomb.<br><a href=\"../images/longshots/m04-war-factory.jpg\" target=\"_blank\">View sightline</a>"
+      }
+  },
+  "longshot-target": {
+      "1": {
+      "desc": "The target is called \"Matthias Zell\", who carries a Panzerfaust and moves back and forth across the platform on top of the refinery. You can also find a second target by the name of \"Edwald Seidel\" on the same platform to the left of the first target. You must kill either target from at least 457 meters to earn the Authentic Long Shot gold medal."
+      }
   }
 }
