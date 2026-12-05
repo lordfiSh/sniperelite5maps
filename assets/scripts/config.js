@@ -66,7 +66,8 @@ app.markerGroups = {
 	'hidden-items': {sidebarIcon: 'hidden-item'},
 	'stone-eagles': {sidebarIcon: 'stone-eagle'},
 	'workbenches': {sidebarIcon: 'workbench'},
-	
+
+	'long-shots': {sidebarIcon: 'longshot-position'},
 	'objectives': {sidebarIcon: 'objective'},
 	'tools': {sidebarIcon: 'default'},
 	'vehicles': {sidebarIcon: 'truck'},
@@ -90,6 +91,10 @@ app.markerTypes = {
 	'exit': {group: 'objectives', displayMode: 'label-type-id-sub'},
 	'intel': {group: 'objectives', displayMode: 'label'},
 	'intel-source': {group: 'objectives', icon: 'default', displayMode: 'type'},
+
+	// long shot
+	'longshot-position': {group: 'long-shots', icon: 'longshot-position', displayMode: 'label-type'},
+	'longshot-target': {group: 'long-shots', icon: 'longshot-target', displayMode: 'label-type', noCount: true},
 	
 	// tools
 	'bolt-cutters': {group: 'tools', icon: 'default', displayMode: 'type'},
@@ -146,6 +151,8 @@ app.markerIcons = {
 	'primary': {folder: 'objectives', size: [42, 42]},
 	'secondary': {folder: 'objectives', size: [30, 30]},
 	'kill-list': {folder: 'objectives', size: [30, 30]},
+	'longshot-target': {folder: 'objectives', size: [30, 30]},
+	'longshot-position': {folder: 'objectives', size: [30, 26]},
 	
 	'aircraft': {folder: 'vehicles', size: [28, 28]},
 	'armoured-car': {folder: 'vehicles', size: [28, 28]},

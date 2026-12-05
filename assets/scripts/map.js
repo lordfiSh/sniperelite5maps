@@ -284,7 +284,7 @@
 			
 			if(isMarkerTransparent(lat, lng)) {
 				marker.setOpacity(app.transparentMarkerOpacity ?? 0.5);
-				app.markerCount[group]--;
+				if(!typeInfo?.noCount) app.markerCount[group]--;
 			}
 			
 			marker.on('contextmenu', () => {
@@ -351,8 +351,9 @@
 				
 				const group = markerInfo.group;
 				app.markerCount[group] ??= 0;
-				app.markerCount[group]++;
-				
+				if(!app.markerTypes[markerInfo.type]?.noCount)
+					app.markerCount[group]++;
+
 				const marker = createLeafletMarker(markerInfo);
 				layers[group] ??= [];
 				layers[group].push(marker);
@@ -373,7 +374,24 @@
 				addMarker(zipline.startMarker);
 				//addMarker(zipline.endMarker);
 			}
-			
+
+			for(const longShot of app.mapData.longShots ?? []) {
+				const points = [
+					longShot.shooterPosition,
+					longShot.targetPosition
+				];
+				const polyline = L.polyline(points, {
+					color: '#E3B341',
+					weight: 2,
+					dashArray: '8 8'
+				});
+				layers['long-shots'] ??= [];
+				layers['long-shots'].push(polyline);
+
+				addMarker(longShot.shooterMarker);
+				addMarker(longShot.targetMarker);
+			}
+
 			app.layers = layers;
 			app.leafletLayers = {};
 			
@@ -415,14 +433,15 @@
 		
 		function setMarkerTransparent(lat, lng, marker, group, transparent) {
 			if(transparent === isMarkerTransparent(lat, lng)) return;
-			
+
+			const counts = !app.markerTypes[marker.options.markerInfo?.type]?.noCount;
 			if(transparent) {
 				marker.setOpacity(app.transparentMarkerOpacity ?? 0.5);
-				app.markerCount[group]--;
+				if(counts) app.markerCount[group]--;
 				app.transparentMarkers.push(lat + ';' + lng);
 			} else {
 				marker.setOpacity(1.0);
-				app.markerCount[group]++;
+				if(counts) app.markerCount[group]++;
 				app.transparentMarkers.splice(app.transparentMarkers.indexOf(lat + ';' + lng), 1);
 			}
 			

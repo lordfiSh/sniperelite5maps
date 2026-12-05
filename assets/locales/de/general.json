@@ -49,6 +49,7 @@
       "stone-eagles": "Steinerne Adler",
       "workbenches": "Werkbänke",
 
+      "long-shots": "Weitschüsse",
       "objectives": "Aufgaben",
       "tools": "Werkzeuge",
       "vehicles": "Fahrzeuge",
@@ -69,6 +70,9 @@
       "primary": "Hauptziel",
       "secondary": "Nebenziel",
       "kill-list": "Todesliste",
+      "long-shot": "Weitschuss",
+      "longshot-position": "Schussposition",
+      "longshot-target": "Ziel",
       "start": "Missions-Start",
       "exit": "Missions-Ausgang",
       "intel": "Informationen",

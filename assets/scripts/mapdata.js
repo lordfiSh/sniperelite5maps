@@ -121,6 +121,17 @@ function makeZipline(id, start, end) {
 	return {id, startPosition, endPosition, startMarker, endMarker};
 }
 
+function makeLongShot(id, shooter, target) {
+	const [y1, x1] = shooter;
+	const [y2, x2] = target;
+	const shooterPosition = [y1 ?? 0, x1 ?? 0];
+	const targetPosition = [y2 ?? 0, x2 ?? 0];
+	const label = `${translateType('long-shot')} ${id}`;
+	const shooterMarker = makeMarker('longshot-position', id, y1, x1, false, label);
+	const targetMarker = makeMarker('longshot-target', id, y2, x2, false, label);
+	return {id, shooterPosition, targetPosition, shooterMarker, targetMarker};
+}
+
 function processMarker(marker) {
 	const mainLabel = getMainLabel(marker.type, marker.id, marker.labelOverride);
 	const subLabel = getSubLabel(marker.type, marker.id);
