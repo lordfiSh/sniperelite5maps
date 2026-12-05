@@ -95,6 +95,7 @@ app.mapData.markers = [
 	makeMarker('body-box', 0, 2237, 1676), // first floor
 	makeMarker('body-box', 0, 1969, 1712), // first floor
 	makeMarker('body-box', 0, 1984, 1751), // first floor
+	makeMarker('body-box', 0, 1608, 796),  // near long shot
 	
 	makeMarker('supply-crate', 'crowbar', 912, 1931),
 	makeMarker('supply-crate', 'crowbar', 1689, 2253),
