@@ -6,6 +6,8 @@ app.mapData = {
 	neutralZoom: 4,
 	defaultZoom: 2,
 	dimensions: [4800, 4792],
+	// Extra bounds to reach the long shot target icon
+	bounds: [[-4500, -2000], [4800 + 2000, 4792 + 2000]],
 	//focus: [100, 100]
 };
 
@@ -209,4 +211,8 @@ app.mapData.markers = [
 	makeMarker('cardboard-pidgeon', 0, 2900,2292),
 	makeMarker('cardboard-pidgeon', 0, 2802,2253),
 	makeMarker('cardboard-pidgeon', 0, 2821,2339)
+];
+
+app.mapData.longShots = [
+	makeLongShot(1, [2558,2354], [-2704, 1580]),
 ];
