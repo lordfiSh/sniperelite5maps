@@ -173,12 +173,12 @@
   },
   "longshot-position": {
     "1": {
-      "desc": "Stand inside the small, open building with a body box.<br><a class=\"lightbox\" href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">View Screenshot</a>"
+      "desc": "Stand inside the small, open building with a body box."
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "The target is called \"Timo Franziska\" and moves between two spots on a small out-of-bounds hill. You must kill him from at least 525 meters to earn the Authentic Long Shot gold medal.<br><a class=\"lightbox\" href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">View Goal</a>"
+      "desc": "The target is called \"Timo Franziska\" and moves between two spots on a small out-of-bounds hill. You must kill him from at least 525 meters to earn the Authentic Long Shot gold medal."
     }
   }
 }

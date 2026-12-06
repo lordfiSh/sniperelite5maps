@@ -827,7 +827,13 @@
 			app.showMarkerGroup(marker.options.markerInfo.group);
 			updatePermanentMarker(marker);
 			if(marker) {
-				app.leafletMap.flyTo(position, zoom, options);
+				// center marker and popup together, so tall popups are not cut off (esp. on mobile)
+				const map = app.leafletMap;
+				const targetZoom = zoom ?? map.getZoom();
+				const popupHeight = marker.getPopup()?.getElement()?.offsetHeight ?? 0;
+				const offset = Math.min(popupHeight, map.getSize().y - 40) / 2;
+				const center = map.unproject(map.project(L.latLng(position), targetZoom).subtract([0, offset]), targetZoom);
+				map.flyTo(center, zoom, options);
 			} else {
 				console.warn('No marker found at ' + app.formatCoordinates(position));
 			}

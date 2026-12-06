@@ -62,6 +62,7 @@
     "submit": "Marker bei {{y}},{{x}} vorschlagen",
     "go-to-longshot-position": "Zur Schussposition",
     "go-to-longshot-target": "Zum Ziel",
+    "view-screenshot": "Screenshot ansehen",
     "open-image": "Bild in voller Größe öffnen",
     "type": {
       "letter": "Brief",

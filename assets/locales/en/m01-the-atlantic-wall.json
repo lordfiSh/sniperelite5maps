@@ -223,12 +223,12 @@
   },
   "longshot-position": {
     "1": {
-      "desc": "Stand near the hedge wall, beside a power pole with sandbags at its base.<br><a class=\"lightbox\" href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">View Screenshot</a>"
+      "desc": "Stand near the hedge wall, beside a power pole with sandbags at its base."
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "The target is called \"Elmar Hilmar\" and moves between two open windows on the first floor of the building. He can be hard to spot between the trees. You must kill him from at least 725 meters to earn the Authentic Long Shot gold medal.<br><a class=\"lightbox\" href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">View Goal</a>"
+      "desc": "The target is called \"Elmar Hilmar\" and moves between two open windows on the first floor of the building. He can be hard to spot between the trees. You must kill him from at least 725 meters to earn the Authentic Long Shot gold medal."
     }
   }
 }

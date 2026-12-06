@@ -503,6 +503,26 @@ html, body {
     cursor: pointer;
 }
 
+/* long shot: screenshot thumbnail, opens the lightbox */
+.leaflet-popup-content a.popup-thumbnail {
+    display: block;
+    margin-top: 8px;
+    border: 1px solid #393128;
+    background: #0E0E0F;
+    cursor: zoom-in;
+}
+
+.leaflet-popup-content a.popup-thumbnail:hover {
+    border-color: #E3B341;
+}
+
+.leaflet-popup-content a.popup-thumbnail img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
 /* long shot: jump to the other end */
 .leaflet-popup-content a.popup-jump-link {
     display: block;
