@@ -60,6 +60,9 @@
   "marker": {
     "unverified": "<u>UNVERIFIED</u>",
     "submit": "Submit marker at {{y}},{{x}}",
+    "go-to-longshot-position": "Go to shooting position",
+    "go-to-longshot-target": "Go to target",
+    "open-image": "Open full-size image",
     "type": {
       "letter": "Letter",
       "document": "Classified Document",

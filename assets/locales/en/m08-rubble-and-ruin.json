@@ -235,12 +235,12 @@
 
   "longshot-position": {
     "1": {
-    "desc": "Climb the ladder and stand near the windows on the second floor of the broken building, near the zip line.<br><a href=\"../images/longshots/m08-rubble-and-ruin.jpg\" target=\"_blank\">View sightline</a>"
+    "desc": "Climb the ladder and stand near the windows on the second floor of the broken building, near the zip line.<br><a class=\"lightbox\" href=\"../images/longshots/m08-rubble-and-ruin.jpg\" target=\"_blank\">View Screenshot</a>"
   }
   },
   "longshot-target": {
       "1": {
-      "desc": "The target is called \"Alfred Koegel\" and stands on top of the U-boat pen near an anti-aircraft gun, with a few searchlights facing the sky nearby. You must kill the target from at least 575 meters to earn the Authentic Long Shot gold medal."
+      "desc": "The target is called \"Alfred Koegel\" and stands on top of the U-boat pen near an anti-aircraft gun, with a few searchlights facing the sky nearby. You must kill the target from at least 575 meters to earn the Authentic Long Shot gold medal.<br><a class=\"lightbox\" href=\"../images/longshots/m08-rubble-and-ruin.jpg\" target=\"_blank\">View Goal</a>"
       }
   }
 }

@@ -60,6 +60,9 @@
   "marker": {
     "unverified": "<u>UNBESTÄTIGT</u>",
     "submit": "Marker bei {{y}},{{x}} vorschlagen",
+    "go-to-longshot-position": "Zur Schussposition",
+    "go-to-longshot-target": "Zum Ziel",
+    "open-image": "Bild in voller Größe öffnen",
     "type": {
       "letter": "Brief",
       "document": "Geheimdokument",

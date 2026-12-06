@@ -915,6 +915,73 @@
 			}
 		}
 	}
+
+	// image lightbox (for links with class "lightbox", e.g. long shot sightlines)
+	{
+		app.openLightbox = openLightbox;
+		app.closeLightbox = closeLightbox;
+
+		let lightbox;
+
+		function openLightbox(src, caption) {
+			closeLightbox();
+
+			lightbox = $(`
+				<div class="lightbox-overlay" role="dialog" aria-modal="true">
+					<a class="lightbox-button lightbox-open" target="_blank" rel="noopener"><i class="fa fa-external-link"></i></a>
+					<button class="lightbox-button lightbox-close" type="button" aria-label="Close">&times;</button>
+					<figure class="lightbox-figure">
+						<div class="lightbox-spinner"></div>
+						<a class="lightbox-image-link" target="_blank" rel="noopener"><img class="lightbox-image" alt=""></a>
+						<figcaption class="lightbox-caption"></figcaption>
+					</figure>
+				</div>
+			`);
+
+			const img = lightbox.find('.lightbox-image');
+			img.attr('alt', caption ?? '');
+			img.on('load', () => lightbox?.addClass('is-loaded'));
+			img.on('error', () => lightbox?.addClass('is-loaded'));
+			img.attr('src', src);
+			lightbox.find('.lightbox-caption').text(caption ?? '').prop('hidden', !caption);
+
+			// clicking the image (or the open button) opens the file itself in a new tab
+			const openLabel = $.t('marker.open-image');
+			lightbox.find('.lightbox-open, .lightbox-image-link').attr({href: src, title: openLabel, 'aria-label': openLabel});
+
+			// close on any click except on the image / open links
+			lightbox.on('click', event => {
+				if(!$(event.target).closest('.lightbox-image-link, .lightbox-open').length) closeLightbox();
+			});
+
+			$('body').append(lightbox);
+			// next frame, so the fade-in transition plays
+			requestAnimationFrame(() => lightbox?.addClass('is-open'));
+		}
+
+		function closeLightbox() {
+			if(!lightbox) return;
+			const current = lightbox;
+			lightbox = undefined;
+			current.removeClass('is-open');
+			setTimeout(() => current.remove(), 200);
+		}
+
+		// capture phase, because leaflet stops click propagation inside popups
+		document.addEventListener('click', event => {
+			const link = event.target.closest?.('a.lightbox');
+			if(!link) return;
+			event.preventDefault();
+			event.stopPropagation();
+
+			const popupTitle = link.closest('.leaflet-popup-content')?.querySelector('h3')?.textContent;
+			openLightbox(link.href, link.dataset.caption ?? popupTitle ?? link.textContent);
+		}, true);
+
+		document.addEventListener('keydown', event => {
+			if(event.key === 'Escape') closeLightbox();
+		});
+	}
 	
 	// initialization
 	{

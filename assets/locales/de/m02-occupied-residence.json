@@ -173,12 +173,12 @@
   },
   "longshot-position": {
     "1": {
-      "desc": "Stelle dich in das kleine, offene Gebäude mit einer leeren Kiste.<br><a href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">Sichtlinie ansehen</a>"
+      "desc": "Stelle dich in das kleine, offene Gebäude mit einer leeren Kiste.<br><a class=\"lightbox\" href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">Screenshot ansehen</a>"
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "Das Ziel heißt \"Timo Franziska\" und bewegt sich zwischen zwei Stellen auf einem kleinen Hügel außerhalb des Spielbereichs. Du musst ihn aus mindestens 525 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+      "desc": "Das Ziel heißt \"Timo Franziska\" und bewegt sich zwischen zwei Stellen auf einem kleinen Hügel außerhalb des Spielbereichs. Du musst ihn aus mindestens 525 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten.<br><a class=\"lightbox\" href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">Ziel ansehen</a>"
     }
   }
 }

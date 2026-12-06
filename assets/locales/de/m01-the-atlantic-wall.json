@@ -223,12 +223,12 @@
   },
   "longshot-position": {
     "1": {
-      "desc": "Stelle dich an die Heckenmauer, neben einen Strommast mit Sandsäcken an seinem Fuß.<br><a href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">Sichtlinie ansehen</a>"
+      "desc": "Stelle dich an die Heckenmauer, neben einen Strommast mit Sandsäcken an seinem Fuß.<br><a class=\"lightbox\" href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">Screenshot ansehen</a>"
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "Das Ziel heißt \"Elmar Hilmar\" und bewegt sich zwischen zwei offenen Fenstern im ersten Stock des Gebäudes. Er kann zwischen den Bäumen schwer zu erkennen sein. Du musst ihn aus mindestens 725 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+      "desc": "Das Ziel heißt \"Elmar Hilmar\" und bewegt sich zwischen zwei offenen Fenstern im ersten Stock des Gebäudes. Er kann zwischen den Bäumen schwer zu erkennen sein. Du musst ihn aus mindestens 725 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten.<br><a class=\"lightbox\" href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">Ziel ansehen</a>"
     }
   }
 }

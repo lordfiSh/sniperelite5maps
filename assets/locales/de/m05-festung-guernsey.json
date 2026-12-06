@@ -204,12 +204,12 @@
   },
   "longshot-position": {
     "1": {
-      "desc": "Stelle dich oben auf den Vorsprung mit den Ranken, die zum Dach des Startpunkts \"Landhaus\" führen.<br><a href=\"../images/longshots/m05-festung-guernsey.jpg\" target=\"_blank\">Sichtlinie ansehen</a>"
+      "desc": "Stelle dich oben auf den Vorsprung mit den Ranken, die zum Dach des Startpunkts \"Landhaus\" führen.<br><a class=\"lightbox\" href=\"../images/longshots/m05-festung-guernsey.jpg\" target=\"_blank\">Screenshot ansehen</a>"
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "Das Ziel heißt \"Hugo Lindemann\" und bewegt sich zwischen zwei Schießscharten an einem Bunker, auf dem ein Steinadler sitzt. Er kann durch die Baumreihe schwer zu erkennen sein. Du musst das Ziel aus mindestens 675 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+      "desc": "Das Ziel heißt \"Hugo Lindemann\" und bewegt sich zwischen zwei Schießscharten an einem Bunker, auf dem ein Steinadler sitzt. Er kann durch die Baumreihe schwer zu erkennen sein. Du musst das Ziel aus mindestens 675 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten.<br><a class=\"lightbox\" href=\"../images/longshots/m05-festung-guernsey.jpg\" target=\"_blank\">Ziel ansehen</a>"
     }
   }
 }

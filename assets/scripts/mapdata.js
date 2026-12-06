@@ -129,14 +129,21 @@ function makeLongShot(id, shooter, target) {
 	const label = `${translateType('long-shot')} ${id}`;
 	const shooterMarker = makeMarker('longshot-position', id, y1, x1, false, label);
 	const targetMarker = makeMarker('longshot-target', id, y2, x2, false, label);
+	// cross-links, so the other end can be reached without panning the map (esp. on mobile)
+	shooterMarker.jumpLink = {position: targetPosition, label: $.t('marker.go-to-longshot-target')};
+	targetMarker.jumpLink = {position: shooterPosition, label: $.t('marker.go-to-longshot-position')};
 	return {id, shooterPosition, targetPosition, shooterMarker, targetMarker};
 }
 
 function processMarker(marker) {
 	const mainLabel = getMainLabel(marker.type, marker.id, marker.labelOverride);
 	const subLabel = getSubLabel(marker.type, marker.id);
-	const description = getDescription(marker.type, marker.id, marker.descOverride);
-	
+	let description = getDescription(marker.type, marker.id, marker.descOverride);
+	if(marker.jumpLink) {
+		const [y, x] = marker.jumpLink.position;
+		description += `<a class="popup-jump-link" onclick="app.focusMarkerAt([${y}, ${x}]);">&#10132; ${marker.jumpLink.label}</a>`;
+	}
+
 	marker.popupContent = composePopupContent(mainLabel, subLabel, description, marker.unverified);
 	marker.searchLabel = composeSearchLabel(mainLabel, subLabel);
 	

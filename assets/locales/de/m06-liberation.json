@@ -164,12 +164,12 @@
   "special.2.label": "Glas",
   "longshot-position": {
     "1": {
-      "desc": "Stelle dich in die Lücke zwischen den Hecken, links von dem Soldaten, der dich vor einem Scharfschützen warnt, der die Brücke beobachtet.<br><a href=\"../images/longshots/m06-liberation.jpg\" target=\"_blank\">Sichtlinie ansehen</a>"
+      "desc": "Stelle dich in die Lücke zwischen den Hecken, links von dem Soldaten, der dich vor einem Scharfschützen warnt, der die Brücke beobachtet.<br><a class=\"lightbox\" href=\"../images/longshots/m06-liberation.jpg\" target=\"_blank\">Screenshot ansehen</a>"
     }
   },
   "longshot-target": {
     "1": {
-      "desc": "Das Ziel heißt \"Florian Bedner\" und ist ein Scharfschütze, der oben auf dem zerstörten Kirchturm postiert ist. Du musst das Ziel aus mindestens 560 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+      "desc": "Das Ziel heißt \"Florian Bedner\" und ist ein Scharfschütze, der oben auf dem zerstörten Kirchturm postiert ist. Du musst das Ziel aus mindestens 560 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten.<br><a class=\"lightbox\" href=\"../images/longshots/m06-liberation.jpg\" target=\"_blank\">Ziel ansehen</a>"
     }
   }
 }
