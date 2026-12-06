@@ -67,7 +67,7 @@ app.markerGroups = {
 	'stone-eagles': {sidebarIcon: 'stone-eagle'},
 	'workbenches': {sidebarIcon: 'workbench'},
 
-	'long-shots': {sidebarIcon: 'longshot-position'},
+	'long-shots': {sidebarIcon: 'longshot-white'},
 	'objectives': {sidebarIcon: 'objective'},
 	'tools': {sidebarIcon: 'default'},
 	'vehicles': {sidebarIcon: 'truck'},
@@ -153,6 +153,7 @@ app.markerIcons = {
 	'kill-list': {folder: 'objectives', size: [30, 30]},
 	'longshot-target': {folder: 'objectives', size: [30, 30]},
 	'longshot-position': {folder: 'objectives', size: [30, 26]},
+	'longshot-white': {folder: 'objectives', size: [30, 30]},
 	
 	'aircraft': {folder: 'vehicles', size: [28, 28]},
 	'armoured-car': {folder: 'vehicles', size: [28, 28]},
