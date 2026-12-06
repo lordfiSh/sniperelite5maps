@@ -49,7 +49,7 @@
       "stone-eagles": "Stone Eagles",
       "workbenches": "Workbenches",
 
-      "long-shots": "Long Shot",
+      "long-shots": "Gold Long Shot",
       "objectives": "Objectives",
       "tools": "Tools",
       "vehicles": "Vehicles",
@@ -70,7 +70,7 @@
       "primary": "Primary Objective",
       "secondary": "Secondary Objective",
       "kill-list": "Kill List Target",
-      "long-shot": "Long Shot",
+      "long-shot": "Gold Long Shot",
       "longshot-position": "Shooting Position",
       "longshot-target": "Target",
       "start": "Mission Start",
