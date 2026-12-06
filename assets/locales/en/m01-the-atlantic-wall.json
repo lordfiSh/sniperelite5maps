@@ -220,5 +220,15 @@
       "label": "Steffen Beckendorf",
       "desc": "Kill Beckendorf with an Explosion"
     }
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stand near the hedge wall, beside a power pole with sandbags at its base.<br><a href=\"../images/longshots/m01-the-atlantic-wall.jpg\" target=\"_blank\">View sightline</a>"
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "The target is called \"Elmar Hilmar\" and moves between two open windows on the first floor of the building. He can be hard to spot between the trees. You must kill him from at least 725 meters to earn the Authentic Long Shot gold medal."
+    }
   }
 }

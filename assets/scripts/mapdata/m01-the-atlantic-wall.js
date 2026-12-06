@@ -202,3 +202,7 @@ app.mapData.markers = [
 	
 	makeMarker('boat', 0, 1090,1888),
 ];
+
+app.mapData.longShots = [
+	makeLongShot(1, [1898,3199], [2419,843]),
+];

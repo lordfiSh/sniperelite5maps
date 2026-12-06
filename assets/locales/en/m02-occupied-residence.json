@@ -170,5 +170,15 @@
       "label": "Friedrich Kummler",
       "desc": "Find and Kill Friedrich Kummler."
     }
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stand inside the small, open building with a body box.<br><a href=\"../images/longshots/m02-occupied-residence.jpg\" target=\"_blank\">View sightline</a>"
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "The target is called \"Timo Franziska\" and moves between two spots on a small out-of-bounds hill. You must kill him from at least 525 meters to earn the Authentic Long Shot gold medal."
+    }
   }
 }

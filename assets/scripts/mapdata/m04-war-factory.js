@@ -165,3 +165,8 @@ app.mapData.ziplines = [
 	makeZipline(4, [2014,1220], [1873,1154]),
 	makeZipline(5, [2217,2204], [2120,2084]),
 ];
+
+// TODO test if shooting the panzerfaust counts as a kill for the gold medal
+app.mapData.longShots = [
+	makeLongShot(1, [2795,920], [2293,2311]),
+];

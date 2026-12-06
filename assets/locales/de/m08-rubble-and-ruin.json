@@ -235,5 +235,15 @@
   "special": {
     "1.label": "Lose Bretter",
     "2.label": "Durchbrochener Kamin"
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Klettere die Leiter hinauf und stelle dich in der Nähe der Fenster im zweiten Stock des zerstörten Gebäudes, nahe der Seilrutsche.<br><a href=\"../images/longshots/m08-rubble-and-ruin.jpg\" target=\"_blank\">Sichtlinie ansehen</a>"
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "Das Ziel heißt \"Alfred Koegel\" und steht oben auf dem U-Boot-Bunker nahe einer Flugabwehrkanone, in deren Nähe einige Suchscheinwerfer in den Himmel gerichtet sind. Du musst das Ziel aus mindestens 575 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+    }
   }
 }

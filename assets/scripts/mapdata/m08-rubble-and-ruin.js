@@ -224,3 +224,6 @@ app.mapData.ziplines = [
 	makeZipline(17, [1389,1203], [1454,1257]),
 ];
 
+app.mapData.longShots = [
+	makeLongShot(1, [749,1114], [2483,1964]),
+];

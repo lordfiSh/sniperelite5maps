@@ -161,5 +161,16 @@
     "speaker.2.desc": "Linked to @link[alarm.2|this alarm].",
     "speaker.3.desc": "Linked to @link[alarm.3|this alarm].",
     "special.1.label": "Poison",
-    "special.2.label": "Drinking Glass"
+    "special.2.label": "Drinking Glass",
+
+    "longshot-position": {
+      "1": {
+      "desc": "Stand in the gap between hedges to the left of the soldier who warns you about a sniper watching the bridge.<br><a href=\"../images/longshots/m06-liberation.jpg\" target=\"_blank\">View sightline</a>"
+    }
+    },
+    "longshot-target": {
+        "1": {
+        "desc": "The target is called \"Florian Bedner\" and is a sniper stationed on top of the broken church tower. You must kill the target from at least 560 meters to earn the Authentic Long Shot gold medal."
+        }
+    }
 }
