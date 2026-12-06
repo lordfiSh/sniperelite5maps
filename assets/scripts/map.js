@@ -575,7 +575,7 @@
 			app.leafletMap.setView(center, zoom, {animate: false});
 			
 			if(app.mapData.tilePath) {
-				new L.PixelTileLayer('https://sniperelite5maps.de/' + app.mapData.tilePath, {
+				new L.PixelTileLayer(app.basePath + app.mapData.tilePath, {
 					tms: true,
 					tileSize: app.tileSize ?? 256,
 					minNativeZoom: app.mapData.minZoom ?? 2,
