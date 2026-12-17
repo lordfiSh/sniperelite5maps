@@ -10,6 +10,14 @@ After cloning the repository run the following commands:
 
 3. `grunt server` _(runs a local webserver listening on port 80 in the background and watches files for changes. Open your web browser to http://localhost)_
 
+Screenshots
+--------------------------------------
+Screenshots for the README and for pull requests live in [docs/screenshots/](docs/screenshots/).
+
+| Long shot popup | Screenshot lightbox |
+| --- | --- |
+| ![Long shot target popup with screenshot thumbnail and jump link](docs/screenshots/longshot-popup-desktop.png) | ![Long shot screenshot opened in the lightbox](docs/screenshots/longshot-lightbox-desktop.png) |
+
 Contributing
 --------------------------------------
 If you want to help translate the page to different languages you can do so on our [Crowdin page](https://crowdin.com/project/sniper-elite-5-maps).
