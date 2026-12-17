@@ -204,5 +204,15 @@
       "desc": "Can be turned on to play music and mask sounds."
     },
     "3.label": "Rat Bomb"
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stand by the open window on the uppermost floor that has vines leading up to it. You might have to back up against the desk with a telephone near the window to be far enough away for this shot."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "The target is called \"Friedrich Koch\" and walks around the leftmost teahouse entrance. Wait for him to get up the stairs and near the ledge out in the sun to ensure he is far enough away. You must kill the target from at least 412 meters to earn the Authentic Long Shot gold medal."
+    }
   }
 }

@@ -161,3 +161,7 @@ app.mapData.markers = [
 app.mapData.ziplines = [
 
 ];
+
+app.mapData.longShots = [
+	makeLongShot(1, [1825,1780], [2338,2995]),
+];
