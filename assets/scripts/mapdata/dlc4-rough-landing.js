@@ -50,3 +50,7 @@ app.mapData.markers = [
 	makeMarker('bolt-cutters', 0, 1790,2514),
 	makeMarker('satchel-charge', 0, 1796,2519),
 ];
+
+app.mapData.longShots = [
+	makeLongShot(1, [1902,3644], [1857,1841]),
+];
