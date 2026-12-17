@@ -141,5 +141,15 @@
       "label": "Bretter",
       "desc": "An der Außenwand. Versteckter Weg in die Festung."
     }
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stelle dich auf die oberste Plattform des Turms. Dazu musst du außen an einem der unteren Fenster die Ranken hinaufklettern, bis zu einer kleinen Plattform über dem Stockwerk mit der Seilrutsche und dem Steinernen Adler."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "Das Ziel heißt \"Alois Steimann\" und ist ein Scharfschütze, der oben auf dem Wachturm der Festung steht. Du musst das Ziel aus mindestens 500 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+    }
   }
 }

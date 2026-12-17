@@ -6,6 +6,10 @@ app.mapData = {
 	neutralZoom: 4,
 	defaultZoom: 2,
 	dimensions: [3832, 3840],
+	// Extra bounds to the north to reach the long shot target icon.
+	// At zoom 1 the whole bounds fit on screen and Leaflet locks the view to their midpoint,
+	// so the max corner is twice the desired zoom-1 center [5316, 2420].
+	bounds: [[0, 0], [5316 * 2, 2420 * 2]],
 	//focus: [100, 100]
 };
 
@@ -197,3 +201,7 @@ app.mapData.ziplines = [
 	makeZipline(6, [942,1493], [1017,1307]),
 	makeZipline(7, [2142,1636], [2217,1498]),
   ];
+
+app.mapData.longShots = [
+	makeLongShot(1, [2843,1741], [4754, 3619]),
+];

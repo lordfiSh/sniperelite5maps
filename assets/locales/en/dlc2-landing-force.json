@@ -141,5 +141,15 @@
       "label": "Planks",
       "desc": "On the outside wall. Covert way inside."
     }
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stand on the topmost platform of the tower. To get there, you'll need to climb some vines outside one of the lower windows to reach a small platform above the floor with the zipline and the stone eagle."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "The target is called \"Alois Steimann\", a sniper who stands on top of the keep's watchtower. You must kill the target from at least 500 meters to earn the Authentic Long Shot gold medal."
+    }
   }
 }

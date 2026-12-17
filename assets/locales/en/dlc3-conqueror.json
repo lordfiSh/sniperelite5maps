@@ -131,5 +131,15 @@
       "desc": "Carried by Vampire-Hunter Frank Schenkel"
     }
   },
-  "special": {}
+  "special": {},
+  "longshot-position": {
+    "1": {
+      "desc": "Stand on top of the castle's tower, near the zipline."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "The target is called \"Luther Waibel\" and can be found on the road in front of the church. He patrols the area a little and sometimes leaves the line of sight. He can be difficult to spot through the fog. You must kill the target from at least 400 meters to earn the Authentic Long Shot gold medal."
+    }
+  }
 }

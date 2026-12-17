@@ -180,12 +180,22 @@
     },
     "code": {
     "1": {
-      "label": "Adminstration Safe Code",
+      "label": "Administration Safe Code",
       "desc": "Carried by Officer upstairs (Jäger Officer)."
       },
       "2": {
         "label": "Vogel Safe Code",
         "desc": "On the meeting room table"
+      }
+    },
+    "longshot-position": {
+      "1": {
+        "desc": "Stand on the very edge of the dock platform, near the starting point with the same name."
+      }
+    },
+    "longshot-target": {
+      "1": {
+        "desc": "The target is called \"Wolf Maus\" and stands on top of the lighthouse far outside the map to the northeast. It may be a bit tricky to line up a shot through the metal crane structure. You must kill the target from at least 460 meters to earn the Authentic Long Shot gold medal."
       }
     }
   }
