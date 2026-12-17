@@ -6,6 +6,10 @@ app.mapData = {
 	neutralZoom: 4,
 	defaultZoom: 2,
 	dimensions: [3464, 3752],
+	// Extra bounds to the north.
+	// At zoom 1 the whole bounds fit on screen and Leaflet locks the view to their midpoint,
+	// so the max y is twice the desired zoom-1 center y (2942); x stays centered on the map.
+	bounds: [[0, 0], [2942 * 2, 3464]],
 	//focus: [100, 100]
 };
 
