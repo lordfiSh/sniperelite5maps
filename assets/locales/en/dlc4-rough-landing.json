@@ -113,5 +113,15 @@
     }
   },
   "special": {
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stand by the wooden fence near the default starting position."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "This long shot doesn't have a specific target: all soldiers on the bridge are far enough away to count for the gold medal, so just pick anyone who stands out in the fog. You must kill your target from at least 400 meters to earn the Authentic Long Shot gold medal."
+    }
   }
 }

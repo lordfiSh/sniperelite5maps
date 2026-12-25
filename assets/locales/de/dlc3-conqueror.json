@@ -131,5 +131,15 @@
       "desc": "Getrangen von Vampirjäger Frank Schenkel"
     }
   },
-  "special": {}
+  "special": {},
+  "longshot-position": {
+    "1": {
+      "desc": "Stelle dich oben auf den Schlossturm, nahe der Seilrutsche."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "Das Ziel heißt \"Luther Waibel\" und befindet sich auf der Straße vor der Kirche. Er patrouilliert ein wenig in der Gegend und verlässt manchmal die Sichtlinie. Im Nebel kann er schwer zu erkennen sein. Du musst das Ziel aus mindestens 400 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+    }
+  }
 }

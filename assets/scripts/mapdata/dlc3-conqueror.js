@@ -6,6 +6,10 @@ app.mapData = {
   neutralZoom: 4,
   defaultZoom: 2,
   dimensions: [2048, 2048],
+  // Extra bounds to the north.
+  // At zoom 1 the whole bounds fit on screen and Leaflet locks the view to their midpoint,
+  // so the max y is twice the desired zoom-1 center y (1130); x stays centered on the map.
+  bounds: [[0, 0], [1130 * 2, 2048]],
   //focus: [100, 100]
 };
 
@@ -163,4 +167,8 @@ app.mapData.ziplines = [
   makeZipline(6, [884, 480], [970, 563]),
   makeZipline(7, [1021, 591], [939, 602]),
   makeZipline(8, [1154, 1066], [1167, 1106]),
+];
+
+app.mapData.longShots = [
+  makeLongShot(1, [1233,1376], [685,508]),
 ];

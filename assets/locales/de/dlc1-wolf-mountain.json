@@ -204,5 +204,15 @@
       "desc": "Kann eingeschaltet werden um Musik zu spielen und Geräusche zu übertönen."
     },
     "3.label": "Rattenbombe"
+  },
+  "longshot-position": {
+    "1": {
+      "desc": "Stelle dich im obersten Stockwerk an das offene Fenster, zu dem Ranken hinaufführen. Möglicherweise musst du bis an den Schreibtisch mit dem Telefon neben dem Fenster zurückweichen, um für diesen Schuss weit genug entfernt zu sein."
+    }
+  },
+  "longshot-target": {
+    "1": {
+      "desc": "Das Ziel heißt \"Friedrich Koch\" und läuft am äußersten linken Eingang des Teehauses umher. Warte, bis er die Treppe hinaufgestiegen ist und draußen in der Sonne nahe der Brüstung steht, damit er weit genug entfernt ist. Du musst das Ziel aus mindestens 412 Metern töten, um die Goldmedaille für den Weitschuss auf Authentisch zu erhalten."
+    }
   }
 }
