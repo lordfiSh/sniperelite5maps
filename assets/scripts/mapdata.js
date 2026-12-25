@@ -121,7 +121,7 @@ function makeZipline(id, start, end) {
 	return {id, startPosition, endPosition, startMarker, endMarker};
 }
 
-function makeLongShot(id, shooter, target, image = `../images/longshots/${app.mapData.name}.jpg`) {
+function makeLongShot(id, shooter, target, image = `../images/longshots/${app.mapData.name}.webp`) {
 	const [y1, x1] = shooter;
 	const [y2, x2] = target;
 	const shooterPosition = [y1 ?? 0, x1 ?? 0];

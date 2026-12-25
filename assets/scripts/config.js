@@ -3,6 +3,11 @@ window.app ??= {};
 app.minZoom = 1;
 app.maxZoom = 6;
 app.tileSize = 256;
+// Optional base URL the map tile images are loaded from (must end with a slash).
+// null (default) loads them from this site, which expects the tiles in dist/maps.
+// The tiles are not part of the repository, so without a local copy
+// set this to e.g. 'https://sniperelite5maps.de/' to load them from the live site.
+app.tileBaseUrl = null;
 app.transparentMarkerOpacity = 0.5;
 app.enableCircleMarker = false;
 app.copyMarkerCoordinates = true;

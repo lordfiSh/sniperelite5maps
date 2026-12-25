@@ -5,3 +5,4 @@ maps
 .idea
 *.iml
 .DS_Store
+/*.sh

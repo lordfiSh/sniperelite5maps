@@ -33,7 +33,7 @@
 		
 		let isInTransition = false;
 		let transitionPromise = null;
-		let currentImage = /*localStorage['start-page-background'] ??*/ 'images/backgrounds/m00-neutral.jpg';
+		let currentImage = /*localStorage['start-page-background'] ??*/ 'images/backgrounds/m00-neutral.webp';
 		let nextImage = '';
 		let lastRequestPath = '';
 		let lastRequest = 0;
@@ -82,7 +82,7 @@
 				const mapName = $(item).data('map');
 				if(!mapName) return;
 				$(item).on('mouseover', async () => {
-					await setBackground(`images/backgrounds/${mapName}.jpg`);
+					await setBackground(`images/backgrounds/${mapName}.webp`);
 				});
 			});
 			
